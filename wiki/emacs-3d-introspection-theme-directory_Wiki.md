@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-introspection-theme-directory Component Wiki
 
-Emacs 3D introspection theme directory
+Emacs 3D introspection theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 
