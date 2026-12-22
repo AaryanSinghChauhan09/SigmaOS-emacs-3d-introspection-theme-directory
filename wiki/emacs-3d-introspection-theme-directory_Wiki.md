@@ -4,7 +4,7 @@ Emacs 3D introspection theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-introspection-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
